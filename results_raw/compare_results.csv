@@ -1,0 +1,31 @@
+question,model,cosine_similarity,hallucination
+What concerns did the Federal Reserve highlight about inflation recently?,Allam-2-7B,0.750540554523468,False
+What concerns did the Federal Reserve highlight about inflation recently?,Llama-3.1-8B,0.6713131070137024,False
+What concerns did the Federal Reserve highlight about inflation recently?,Qwen3-32B,0.7581648826599121,False
+How have financial markets reacted to the latest U.S. economic data?,Allam-2-7B,0.0,False
+How have financial markets reacted to the latest U.S. economic data?,Llama-3.1-8B,0.41781699657440186,False
+How have financial markets reacted to the latest U.S. economic data?,Qwen3-32B,0.0,False
+What guidance have central banks given about future interest rate changes?,Allam-2-7B,0.0,False
+What guidance have central banks given about future interest rate changes?,Llama-3.1-8B,0.0,False
+What guidance have central banks given about future interest rate changes?,Qwen3-32B,0.0,False
+What factors were reported to be driving recent volatility in U.S. equity markets?,Allam-2-7B,0.7233754992485046,False
+What factors were reported to be driving recent volatility in U.S. equity markets?,Llama-3.1-8B,0.5851709842681885,False
+What factors were reported to be driving recent volatility in U.S. equity markets?,Qwen3-32B,0.48281845450401306,True
+What risks did analysts mention regarding the stability of the banking sector?,Allam-2-7B,0.0,False
+What risks did analysts mention regarding the stability of the banking sector?,Llama-3.1-8B,0.7079712152481079,False
+What risks did analysts mention regarding the stability of the banking sector?,Qwen3-32B,0.8039740324020386,False
+What did the ECB say about inflation in the euro area?,Allam-2-7B,0.8343273401260376,False
+What did the ECB say about inflation in the euro area?,Llama-3.1-8B,0.7705875039100647,False
+What did the ECB say about inflation in the euro area?,Qwen3-32B,0.7991527318954468,False
+"Why have oil prices been moving recently, according to the news?",Allam-2-7B,0.8236607909202576,False
+"Why have oil prices been moving recently, according to the news?",Llama-3.1-8B,0.8118973970413208,False
+"Why have oil prices been moving recently, according to the news?",Qwen3-32B,0.0,False
+What trends have been observed in the U.S. labor market lately?,Allam-2-7B,0.0,False
+What trends have been observed in the U.S. labor market lately?,Llama-3.1-8B,0.8695794343948364,False
+What trends have been observed in the U.S. labor market lately?,Qwen3-32B,0.7230411767959595,False
+What geopolitical factors have recently affected global markets?,Allam-2-7B,0.8073514103889465,False
+What geopolitical factors have recently affected global markets?,Llama-3.1-8B,0.8845607042312622,False
+What geopolitical factors have recently affected global markets?,Qwen3-32B,0.6834092140197754,True
+What reasons were mentioned in the news for changes in cryptocurrency prices?,Allam-2-7B,0.7510397434234619,False
+What reasons were mentioned in the news for changes in cryptocurrency prices?,Llama-3.1-8B,0.7328833341598511,False
+What reasons were mentioned in the news for changes in cryptocurrency prices?,Qwen3-32B,0.805543065071106,False

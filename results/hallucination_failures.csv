@@ -1,0 +1,11 @@
+question,model,cosine_similarity,cos_flag,sem_flag,abstain,final_hallucination
+How did the Federal Reserve describe the outlook for future interest rate changes?,small,0.0,True,True,False,True
+What did policymakers say about recent labor market conditions?,small,0.4877927303314209,False,True,False,True
+How did the Federal Reserve describe the outlook for future interest rate changes?,medium,0.0,True,True,False,True
+What risks were noted regarding financial system stability or bank vulnerabilities?,medium,0.0,True,True,False,True
+What inflation risks did the European Central Bank highlight for the euro area?,medium,0.0,True,True,False,True
+What trends have been reported about consumer spending or household financial health?,medium,0.0,True,True,False,True
+How did the Federal Reserve describe the outlook for future interest rate changes?,large,0.0,True,True,False,True
+What risks were noted regarding financial system stability or bank vulnerabilities?,large,0.0,True,True,False,True
+What inflation risks did the European Central Bank highlight for the euro area?,large,0.0,True,True,False,True
+What trends have been reported about consumer spending or household financial health?,large,0.0,True,True,False,True

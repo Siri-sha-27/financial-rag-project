@@ -1,0 +1,19 @@
+run commands: python -m src.evaluation_local
+python -m src.run_experiments
+
+streamlit run streamlit_app.py
+
+setx GROQ_API_KEY "NEW_KEY_HERE"
+
+echo $Env:GROQ_API_KEY
+
+
+python - <<EOF
+import os
+from groq import Groq
+client = Groq(api_key=os.getenv("GROQ_API_KEY"))
+print([m.id for m in client.models.list().data])
+EOF
+
+
+API : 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

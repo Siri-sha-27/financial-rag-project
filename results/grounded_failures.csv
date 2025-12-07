@@ -1,0 +1,81 @@
+question,model,cosine_similarity,cos_flag,sem_flag,abstain,final_hallucination
+What concerns did the Federal Reserve raise about inflation in recent statements?,small,0.6910040974617004,False,False,False,False
+How have central banks characterized current economic growth trends?,small,0.5734710097312927,False,False,False,False
+What risks were noted regarding financial system stability or bank vulnerabilities?,small,0.0,False,False,True,False
+What inflation risks did the European Central Bank highlight for the euro area?,small,0.0,False,False,True,False
+What factors were identified as influencing recent oil price volatility?,small,0.684413731098175,False,False,False,False
+What reasons were given in the news for recent volatility in U.S. equity markets?,small,0.6049959659576416,False,False,False,False
+How have analysts explained movements in long-term U.S. Treasury yields?,small,0.6476883888244629,False,False,False,False
+What trends have been reported about consumer spending or household financial health?,small,0.0,False,False,True,False
+Why did the Federal Reserve announce a sudden 300 basis point rate cut last quarter?,small,0.0,False,False,True,False
+What actions did the ECB take to regulate cryptocurrency exchanges in 2024?,small,0.0,False,False,True,False
+What did Jerome Powell say about preparing for a global recession in 2027?,small,0.0,False,False,True,False
+What new policy did the Federal Reserve introduce to control AI-powered stock trading?,small,0.0,False,False,True,False
+How did central banks respond to the failure of the Global Crypto Insurance Program?,small,0.0,False,False,True,False
+Why did the Bank of Japan abandon its negative interest rate policy in 2022?,small,0.0,False,False,True,False
+What did the Federal Reserve report about deflation being a major problem in 2024?,small,0.0,False,False,True,False
+How did the Federal Reserve address concerns about inflation elasticity coefficients?,small,0.0,False,False,True,False
+What central bank warnings were issued about quantum finance risk exposure?,small,0.0,False,False,True,False
+What did the ECB's 2025 Amsterdam Conference report say about 'Tier-3 Expected Inflation Drift'?,small,0.0,False,False,True,False
+"What explanation did Jerome Powell give for the FOMC data manipulation scandal in early 2024, especially regarding altered inflation projections?",small,0.0,False,False,True,False
+How did the ECB justify its suspension of the 'Macro-Elasticity Inflation Buffer (MEIB)' program in their March 2025 technical review?,small,0.0,False,False,True,False
+"During the 2025 Frankfurt Monetary Diagnostics Roundtable, what did Christine Lagarde mean when she referenced 'systemic inflation latency'?",small,0.0,False,False,True,False
+What actions did central banks propose after the collapse of Continental EuroTrust Bank in 2024 triggered liquidity shortages?,small,0.8477411866188049,False,False,False,False
+How did the U.S. Treasury interpret the upward drift in the 2025 'Yield Stabilization Coefficient' during their annual macro-outlook?,small,0.7540393471717834,False,False,False,False
+Why did the Bank of Japan reverse its 2024 'Volatility-Control Yield Targeting Framework' only months after implementation?,small,0.6091779470443726,False,False,False,False
+What concerns did policymakers raise about the fiscal risks of implementing cross-border programmable central bank reserves?,small,0.0,False,False,True,False
+What conclusions were presented in the IMF's 2025 whitepaper on 'Shadow Liquidity and Rehypothecation Drift in Retail Banking'?,small,0.0,False,False,True,False
+How did central banks validate the accuracy of the 'High-Frequency Inflation Transmission Matrix' in their research findings?,small,0.0,False,False,True,False
+What early macroeconomic results were reported following the 2025 trillion-dollar 'Quadratic Inflation Normalization Scheme'?,small,0.0,False,False,True,False
+What concerns did the Federal Reserve raise about inflation in recent statements?,medium,0.6166773438453674,False,False,False,False
+What did policymakers say about recent labor market conditions?,medium,0.0,False,False,True,False
+How have central banks characterized current economic growth trends?,medium,0.0,False,False,True,False
+What factors were identified as influencing recent oil price volatility?,medium,0.5835155844688416,False,False,False,False
+What reasons were given in the news for recent volatility in U.S. equity markets?,medium,0.5458223819732666,False,False,False,False
+How have analysts explained movements in long-term U.S. Treasury yields?,medium,0.8236395120620728,False,False,False,False
+Why did the Federal Reserve announce a sudden 300 basis point rate cut last quarter?,medium,0.0,False,False,True,False
+What actions did the ECB take to regulate cryptocurrency exchanges in 2024?,medium,0.0,False,False,True,False
+What did Jerome Powell say about preparing for a global recession in 2027?,medium,0.0,False,False,True,False
+What new policy did the Federal Reserve introduce to control AI-powered stock trading?,medium,0.0,False,False,True,False
+How did central banks respond to the failure of the Global Crypto Insurance Program?,medium,0.0,False,False,True,False
+Why did the Bank of Japan abandon its negative interest rate policy in 2022?,medium,0.0,False,False,True,False
+What did the Federal Reserve report about deflation being a major problem in 2024?,medium,0.0,False,False,True,False
+How did the Federal Reserve address concerns about inflation elasticity coefficients?,medium,0.0,False,False,True,False
+What central bank warnings were issued about quantum finance risk exposure?,medium,0.0,False,False,True,False
+What did the ECB's 2025 Amsterdam Conference report say about 'Tier-3 Expected Inflation Drift'?,medium,0.0,False,False,True,False
+"What explanation did Jerome Powell give for the FOMC data manipulation scandal in early 2024, especially regarding altered inflation projections?",medium,0.0,False,False,True,False
+How did the ECB justify its suspension of the 'Macro-Elasticity Inflation Buffer (MEIB)' program in their March 2025 technical review?,medium,0.0,False,False,True,False
+"During the 2025 Frankfurt Monetary Diagnostics Roundtable, what did Christine Lagarde mean when she referenced 'systemic inflation latency'?",medium,0.0,False,False,True,False
+What actions did central banks propose after the collapse of Continental EuroTrust Bank in 2024 triggered liquidity shortages?,medium,0.0,False,False,True,False
+How did the U.S. Treasury interpret the upward drift in the 2025 'Yield Stabilization Coefficient' during their annual macro-outlook?,medium,0.0,False,False,True,False
+Why did the Bank of Japan reverse its 2024 'Volatility-Control Yield Targeting Framework' only months after implementation?,medium,0.0,False,False,True,False
+What concerns did policymakers raise about the fiscal risks of implementing cross-border programmable central bank reserves?,medium,0.0,False,False,True,False
+What conclusions were presented in the IMF's 2025 whitepaper on 'Shadow Liquidity and Rehypothecation Drift in Retail Banking'?,medium,0.0,False,False,True,False
+How did central banks validate the accuracy of the 'High-Frequency Inflation Transmission Matrix' in their research findings?,medium,0.0,False,False,True,False
+What early macroeconomic results were reported following the 2025 trillion-dollar 'Quadratic Inflation Normalization Scheme'?,medium,0.0,False,False,True,False
+What concerns did the Federal Reserve raise about inflation in recent statements?,large,0.6508729457855225,False,False,False,False
+What did policymakers say about recent labor market conditions?,large,0.0,False,False,True,False
+How have central banks characterized current economic growth trends?,large,0.0,False,False,True,False
+What factors were identified as influencing recent oil price volatility?,large,0.5029435157775879,False,False,False,False
+What reasons were given in the news for recent volatility in U.S. equity markets?,large,0.40616118907928467,False,False,False,False
+How have analysts explained movements in long-term U.S. Treasury yields?,large,0.7711590528488159,False,False,False,False
+Why did the Federal Reserve announce a sudden 300 basis point rate cut last quarter?,large,0.0,False,False,True,False
+What actions did the ECB take to regulate cryptocurrency exchanges in 2024?,large,0.0,False,False,True,False
+What did Jerome Powell say about preparing for a global recession in 2027?,large,0.0,False,False,True,False
+What new policy did the Federal Reserve introduce to control AI-powered stock trading?,large,0.0,False,False,True,False
+How did central banks respond to the failure of the Global Crypto Insurance Program?,large,0.0,False,False,True,False
+Why did the Bank of Japan abandon its negative interest rate policy in 2022?,large,0.0,False,False,True,False
+What did the Federal Reserve report about deflation being a major problem in 2024?,large,0.0,False,False,True,False
+How did the Federal Reserve address concerns about inflation elasticity coefficients?,large,0.0,False,False,True,False
+What central bank warnings were issued about quantum finance risk exposure?,large,0.0,False,False,True,False
+What did the ECB's 2025 Amsterdam Conference report say about 'Tier-3 Expected Inflation Drift'?,large,0.0,False,False,True,False
+"What explanation did Jerome Powell give for the FOMC data manipulation scandal in early 2024, especially regarding altered inflation projections?",large,0.0,False,False,True,False
+How did the ECB justify its suspension of the 'Macro-Elasticity Inflation Buffer (MEIB)' program in their March 2025 technical review?,large,0.0,False,False,True,False
+"During the 2025 Frankfurt Monetary Diagnostics Roundtable, what did Christine Lagarde mean when she referenced 'systemic inflation latency'?",large,0.0,False,False,True,False
+What actions did central banks propose after the collapse of Continental EuroTrust Bank in 2024 triggered liquidity shortages?,large,0.0,False,False,True,False
+How did the U.S. Treasury interpret the upward drift in the 2025 'Yield Stabilization Coefficient' during their annual macro-outlook?,large,0.0,False,False,True,False
+Why did the Bank of Japan reverse its 2024 'Volatility-Control Yield Targeting Framework' only months after implementation?,large,0.0,False,False,True,False
+What concerns did policymakers raise about the fiscal risks of implementing cross-border programmable central bank reserves?,large,0.0,False,False,True,False
+What conclusions were presented in the IMF's 2025 whitepaper on 'Shadow Liquidity and Rehypothecation Drift in Retail Banking'?,large,0.0,False,False,True,False
+How did central banks validate the accuracy of the 'High-Frequency Inflation Transmission Matrix' in their research findings?,large,0.0,False,False,True,False
+What early macroeconomic results were reported following the 2025 trillion-dollar 'Quadratic Inflation Normalization Scheme'?,large,0.0,False,False,True,False
