@@ -1,0 +1,27 @@
+# Ignore large generated files
+data/faiss_index.bin
+data/doc_store.jsonl
+data/embeddings_store/
+data/*.npy
+data/*.bin
+data/*.jsonl
+
+# Ignore raw datasets
+data_raw/
+data_processed/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Streamlit cache
+.streamlit/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
