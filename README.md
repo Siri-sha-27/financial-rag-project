@@ -88,28 +88,9 @@ You can run one model or compare all three side-by-side.
 
 ---
 
-#  **Project Folder Structure (Simplified)**
+#  **Key Findings from Our Research**
 
-financial-rag-project/
-│
-├── src/
-│ ├── rag_pipeline.py # Core RAG logic
-│ ├── retriever.py # FAISS retriever + embeddings
-│ ├── llm_clients_groq.py # Groq API wrapper
-│ ├── evaluation_local.py # Evaluation metrics + plots
-│ ├── run_fixed_questions.py # 10-question standardized benchmark
-│
-├── results/ # Plots + summary metrics
-├── results_raw/ # Raw outputs from model runs
-├── Screenshots/ # UI images
-│
-├── streamlit_app.py # Full UI interface
-├── questions.txt # 10 evaluation questions
-├── README.md # (this file)
-├── .gitignore
-└── requirements.txt
 
-Key Findings from Our Research
 
 Based on both 10-question benchmark and 30-question extended evaluation, we observed:
 
@@ -132,4 +113,5 @@ Low-similarity retrieved documents correlate with almost all hallucination cases
 5️⃣ Semantic LLM judge is essential
 
 Some hallucinations were not detectable via cosine similarity alone.
+
 
