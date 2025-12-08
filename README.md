@@ -1,4 +1,18 @@
-# 💹 Financial RAG System — A Multi-Model Evaluation of Hallucination in Financial Question Answering
+<h1 align="center">💹 Financial RAG — LLM Hallucination Detection & Model Comparison</h1>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10+-blue.svg" />
+  <img src="https://img.shields.io/badge/Streamlit-App-orange.svg" />
+  <img src="https://img.shields.io/badge/FAISS-Indexing-green.svg" />
+  <img src="https://img.shields.io/badge/License-MIT-success.svg" />
+  <img src="https://img.shields.io/badge/Status-Active-brightgreen.svg" />
+  <img src="https://img.shields.io/badge/Models-Allam--2--7B%20%7C%20Llama--3.1--8B%20%7C%20Qwen3--32B-yellow.svg" />
+</p>
+
+<p align="center">
+A modern Retrieval-Augmented Generation (RAG) pipeline designed for financial domain QA and hallucination analysis across three LLMs.
+</p>
+
 
 This repository contains our complete implementation of a **Retrieval-Augmented Generation (RAG)** system designed specifically for the **financial domain**.  
 Our goal was to understand how different **Large Language Models (LLMs)** behave when answering fact-based financial questions — especially whether they:
@@ -117,6 +131,7 @@ Some hallucinations were not detectable via cosine similarity alone.
 # **Streamlit Visualization**
 <img width="2560" height="1347" alt="image" src="https://github.com/user-attachments/assets/9d530adc-ea16-4aa7-b1de-0e79976d2190" />
 <img width="2560" height="1347" alt="image" src="https://github.com/user-attachments/assets/fb0cc7d4-b361-4949-9cfe-cd18db7e7c13" />
+
 
 
 
