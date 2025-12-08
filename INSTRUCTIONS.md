@@ -1,7 +1,5 @@
 # 📘 Financial RAG Project — Instructions
 
-## 🚀 Getting Started
-
 ### 1️⃣ Clone the Repository
 ```bash
 git clone https://github.com/Siri-sha-27/financial-rag-project.git
