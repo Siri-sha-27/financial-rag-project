@@ -112,11 +112,12 @@ Low-similarity retrieved documents correlate with almost all hallucination cases
 
 5️⃣ Semantic LLM judge is essential
 
-# **Streamlit VIsualization**
-<img width="2560" height="1347" alt="image" src="https://github.com/user-attachments/assets/9d530adc-ea16-4aa7-b1de-0e79976d2190" />
-
-
 Some hallucinations were not detectable via cosine similarity alone.
+
+# **Streamlit Visualization**
+<img width="2560" height="1347" alt="image" src="https://github.com/user-attachments/assets/9d530adc-ea16-4aa7-b1de-0e79976d2190" />
+<img width="2560" height="1347" alt="image" src="https://github.com/user-attachments/assets/fb0cc7d4-b361-4949-9cfe-cd18db7e7c13" />
+
 
 
 
