@@ -36,14 +36,14 @@ Example dataset used
 These documents often provide factual explanations for economic changes, making them ideal for grounding financial Q&A.
 
 ### **Total Corpus Size:**  
-✔ ~60 MB processed text  
-✔ ~2,000+ financial documents  
-✔ Embedded with **MiniLM-L6-v2**  
-✔ Indexed using **FAISS (Flat L2 index)**
+1.~60 MB processed text  
+2. ~2,000+ financial documents  
+3.Embedded with **MiniLM-L6-v2**  
+4.Indexed using **FAISS (Flat L2 index)**
 
 ---
 
-# ⚙️ **Project Workflow (How Everything Works)**
+#  **Project Workflow (How Everything Works)**
 
 This is the high-level pipeline your project implements:
 
@@ -88,7 +88,7 @@ You can run one model or compare all three side-by-side.
 
 ---
 
-# 🧱 **Project Folder Structure (Simplified)**
+#  **Project Folder Structure (Simplified)**
 
 financial-rag-project/
 │
@@ -132,3 +132,4 @@ Low-similarity retrieved documents correlate with almost all hallucination cases
 5️⃣ Semantic LLM judge is essential
 
 Some hallucinations were not detectable via cosine similarity alone.
+
